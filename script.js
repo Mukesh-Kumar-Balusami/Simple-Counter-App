@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", function(){
     // Function to update the displayed counter value
     function updateResult () {
         result.textContent = counter;
-        result.style.color = counter > 0 ? "#67e26b" : counter < 0 ? "#ff7c7c" : "#222";
+        result.style.color = counter > 0 ? "green" : counter < 0 ? "red" : "black";
     }
 
     // Button Functionality for Increment
